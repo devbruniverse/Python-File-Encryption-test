@@ -28,11 +28,11 @@ python -m src.cli generate-key --key-file secret.key
 3. Encrypt a directory:
 
 ```bash
-python -m src.cli encrypt-dir --key-file secret.key --target examples
+python -m src.cli encrypt-dir --key-file secret.key --target test_files
 ```
 
 4. Decrypt a directory:
 
 ```bash
-python -m src.cli decrypt-dir --key-file secret.key --target examples
+python -m src.cli decrypt-dir --key-file secret.key --target test_files
 ```
