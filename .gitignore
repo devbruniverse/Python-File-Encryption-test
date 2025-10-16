@@ -1,0 +1,5 @@
+.DS_Store
+secret.key
+test_files/*.txt.enc
+.venv
+src/__pycache__
